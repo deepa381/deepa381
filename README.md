@@ -1,5 +1,5 @@
 **## Hi, I'm Deepa 👋  
-🎓 3rd Year Computer Science Student at Kalasalingam University  
+🎓 4th Year Computer Science Student at Kalasalingam University  
 
 ---
 
