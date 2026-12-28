@@ -1,38 +1,69 @@
-**## Hi, I'm Deepa 👋  
-🎓 4th Year Computer Science Student at Kalasalingam University  
+# Hi, I'm Manyam Deepa 👋
+
+🎓 **Final Year B.Tech Computer Science Student (2023–2027)** at Kalasalingam Academy of Research and Education.
+
+💻 Aspiring Software Engineer passionate about building practical applications and solving real-world problems through technology.
+
+- 🐍 Exploring Backend Development with Python, Django.
+- ☕ Practicing Java, Data Structures and Algorithms.
+- 🤖 Exploring AI, Generative AI and LLM-powered applications.
+- 🌐 Building full-stack applications using React and modern web technologies.
+- ☁️ Learning Cloud Computing and AWS.
+- 🛠️ Interested in software engineering, system design and scalable applications.
+
+📫 **Reach me:** [deepamanyam666@gmail.com](mailto:deepamanyam666@gmail.com)
 
 ---
 
-- 💻 Learning backend and web development  
-- 🌱 Working with Python and Django  
-- 📘 Learning JavaScript
-- ☕ Practicing Java and Data Structures & Algorithms (DSA)  
-- 🛠 Building projects to improve skills  
+### 🛠️ Languages and Tools
 
-- 📫 Reach me at: deepamanyam666@gmail.com  
-
----
-
-### Languages and Tools:
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,c,python,django,html,css,MySQL,git,github,vscode" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,django,react,html,css,mysql,sqlite,git,github,vscode,aws" />
 </p>
 
 ---
 
-### Projects:
+### 🚀 Featured Projects
 
-- **FoodSaver** – Food donation management system  
-  🔗 https://foodsaver-85bc.onrender.com  
+**1. AI-Powered Library Management System**
+- Full-stack library management application with an AI-powered assistant and book recommendation engine.
+- Built using Django REST Framework, React, SQLite and AI integration.
+- Implemented authentication, role-based access and library management APIs.
 
-- **SkillLens Learner Hackathon Project** – Hackathon-based learning project  
+**2. FoodSaver – Food Donation Management System**
+- A platform connecting food donors with organizations to reduce food waste.
+- Developed using Django with AI chatbot integration and location-based features.
 
-- **Local Store** – Simple e-commerce web application  
+**3. Employee Management System**
+- Full-stack employee management application with CRUD operations.
+- Built using React, Flask and MySQL.
+- Containerized the application using Docker and explored Kubernetes deployment.
 
-- **GFG KARE** – Student community website  
+**4. GFG KARE – Student Community Website**
+- Contributed to developing the GeeksforGeeks student chapter website.
+- Focused on web development and student community initiatives.
 
 ---
 
-Thanks for visiting my profile 🙂
-**
+### 🏆 Achievements & Activities
+
+- Secured departmental academic recognition.
+- Participated in technical hackathons and development activities.
+- Contributed to the GFG Student Chapter at KARE as a Web Developer.
+
+---
+
+### 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/deepa381">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:deepamanyam666@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+⭐ *Always learning, building, and improving — one project at a time.*
